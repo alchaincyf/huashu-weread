@@ -1,0 +1,21 @@
+# 备份与临时文件
+*.bak
+*.bak.*
+*.tmp
+*.swp
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 测试输出 / 用户数据 / 日志
+*.log
+/data/
+/tmp/
