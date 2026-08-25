@@ -19,3 +19,4 @@ venv/
 *.log
 /data/
 /tmp/
+.last-update-check
